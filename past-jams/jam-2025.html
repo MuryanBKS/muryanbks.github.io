@@ -1,172 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>2025 成果展示 | Hello, Godot! Game Jam</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            background-image: url('../images/background.webp');
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            background-position: center;
-        }
-
-        .overlay {
-            position: fixed;
-            inset: 0;
-            background-color: rgba(0, 0, 0, 0);
-            backdrop-filter: blur(4px);
-            z-index: 0;
-        }
-
-        .nav-link {
-            position: relative;
-            display: inline-block;
-            color: #1d4ed8;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            bottom: -6px;
-            width: 0%;
-            height: 2px;
-            background-color: #61ffb0;
-            transition: width 0.3s ease;
-        }
-
-        .nav-link:hover {
-            color: #ffffff;
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        .nav-link-bordered {
-            text-shadow: -1px -1px 0 #1c1d1f, 1px -1px 0 #1c1d1f, -1px 1px 0 #1c1d1f, 1px 1px 0 #1c1d1f;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Hello, Godot! Game Jam 的網站已搬到 Godot 開拓者交流互助公會網站，這頁只負責轉址 -->
+<title>已搬家：Hello, Godot! Game Jam 2025 Summer</title>
+<link rel="canonical" href="https://godot-guild.pages.dev/events/hello-godot-2025-summer/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://godot-guild.pages.dev/events/hello-godot-2025-summer/">
+<script>location.replace("https://godot-guild.pages.dev/events/hello-godot-2025-summer/");</script>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1.25rem;line-height:1.7;color:#1f2328}@media(prefers-color-scheme:dark){body{background:#16181c;color:#e6e8eb}a{color:#7aa7ff}}</style>
 </head>
-
-<body class="text-gray-800 relative">
-    <div class="overlay"></div>
-
-    <!-- 導覽列 -->
-    <nav
-        class="bg-[#065596]/40 backdrop-blur-sm border border-white/20 shadow-md shadow-black/20 text-white p-4 flex flex-wrap items-center justify-between z-10 relative">
-        <div class="flex-1 text-center flex justify-center gap-10 flex-wrap text-[clamp(1rem,2.5vw,1.5rem)]">
-            <a href="../index.html" class="nav-link nav-link-bordered text-white font-semibold">活動資訊</a>
-            <a href="../news.html" class="nav-link nav-link-bordered text-white font-semibold">所有新聞</a>
-            <a href="../faq.html" class="nav-link nav-link-bordered text-white font-semibold">常見問答</a>
-            <a href="../archives.html" class="nav-link nav-link-bordered text-white font-semibold">歷屆回顧</a>
-        </div>
-        <div class="flex items-center gap-4">
-            <a href="https://godotpioneersguild.kktix.cc/events/hellogodot2026" target="_blank"
-                class="nav-link-bordered bg-white/30 hover:bg-yellow-400 text-[clamp(1rem,2.5vw,1.5rem)] text-white font-bold py-2 px-4 rounded shadow-sm shadow-black/40 transition">
-                立即報名
-            </a>
-            <a href="https://discord.com/invite/kpZ5G9HeYT" target="_blank" class="w-12 h-12 block">
-                <img src="../images/logo.png" alt="Logo" class="w-full h-full object-contain" />
-            </a>
-        </div>
-    </nav>
-
-    <main class="max-w-3xl mx-auto py-10 px-4 bg-white/80 backdrop-blur-md rounded-xl mt-6 relative z-10">
-        <h1
-            class="text-3xl md:text-4xl font-bold text-center mb-8 bg-white/10 backdrop-blur-sm px-6 py-3 rounded-full shadow shadow-black/30">
-            🎮 2025 作品展示</h1>
-
-        <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-            <!-- 可依序加入更多作品卡 -->
-            <!-- 2025 作品卡占位符 -->
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDg2NDI0LnBuZw==/300x240%23c/k0fgUe.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：Butterfly</h2>
-                <p class="text-sm text-gray-700 mb-2">成員：Muryan, Peter, Minly</p>
-                <p class="text-sm mb-4">
-                    你，阿槐，是一名沒沒無聞的吉他手，靠著書店打工和餐廳駐唱勉強維持你的小樂團——Aeternum
-                    Papilionem(永遠的蝴蝶)。這一天，你心愛的女朋友，小蝶，告訴了你一個秘密......從此，你的世界天翻地覆，你逐漸分不清夢與現實的界線，對女友的愛與夢想的失落之間......夢境與過去的真相是......？日間的視覺小說+夜間的吸血鬼倖存者！
-                </p>
-                <a href="https://muryan.itch.io/butterfly" target="_blank" class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDg0MzQyLmpwZw==/315x250%23c/1rJ67l.jpg" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：紙片傭兵的毛絨探險</h2>
-                <p class="text-sm text-gray-700 mb-2">懶嵐, 白明櫻</p>
-                <p class="text-sm mb-4">
-                    一張來自捲毛伯爵的委託單？ 身為絨毛控的你，來到了這個慕名已久的毛絨城鎮，成為了毛絨公會的新人傭兵！ 但…城鎮好像在不斷的遭受魔獸襲擊，該如何去幫助你的絨毛前輩並完成捲毛伯爵的委託。
-                    興致高昂的你能否順利的完成任務，又或者陷入絨毛的陷阱？
-                </p>
-                <a href="https://arashi1214.itch.io/fluffy-adventure" target="_blank"
-                    class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDkwMDMwLnBuZw==/315x250%23c/TsQxsQ.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：穿越到書中為了回家的我只能一遍遍砸死尋找能擊敗魔王的勇者的湖中女神</h2>
-                <p class="text-sm text-gray-700 mb-2">xx2865, coffeewine, skymiku39</p>
-                <p class="text-sm mb-4">
-                    你是一位普通人，某天醒來竟發現自己穿越進了一本奇幻小說之中。回家的唯一辦法？幫助故事中的魔王成功統治世界……
-                    不過問題來了，這本書總會生成新的「勇者」，阻礙魔王的勝利。唯一能干預他們命運的，是那位會送出傳說之劍的——湖中女神。 你的任務很簡單：砸死她。一次又一次。 可是本作沒有魔王(ㆆᴗㆆ)
-                </p>
-                <a href="https://dennisfan11.itch.io/hello-godot-game-jam-2" target="_blank"
-                    class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDg3MTg2LnBuZw==/315x250%23c/F5AVJT.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：NiGHT SHiFT</h2>
-                <p class="text-sm text-gray-700 mb-2">艾利歐</p>
-                <p class="text-sm mb-4">
-                    你是一個晚班的社畜，必須要抵抗夜晚會出現的怪物，但刀槍不入的怪物只有一個弱點就是"胃不好"。 所以必須要在怪物攻擊張開嘴時，將怪物討厭的食物丟入口中來擊退怪物。
-                </p>
-                <a href="https://alliot9.itch.io/ggjj02-nightshift" target="_blank"
-                    class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDg3MDk1LnBuZw==/315x250%23c/I6FbHA.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：Save Her!</h2>
-                <p class="text-sm text-gray-700 mb-2">ponponyayaGames</p>
-                <p class="text-sm mb-4">
-                    颱風天趕著參加期末考的小學生，因為一場意外進入到奇怪的異世界。 請玩家們幫助主角小學生，運用各種變異文具作為武器，在時限內打敗考卷與作業本敵人，揭開背後的故事真相。 本遊戲有好、壞兩種結局。
-                    P.S.達成結局後，記得去選單的「結局蒐集」看最後劇情CG圖。
-                </p>
-                <a href="https://ponponyayagames.itch.io/save-her" target="_blank"
-                    class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDg5OTU4LnBuZw==/315x250%23c/ccYhh9.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：Troll & Hater Simulator 酸民攻擊模擬器</h2>
-                <p class="text-sm text-gray-700 mb-2">蛇靈</p>
-                <p class="text-sm mb-4">
-                    現在網路上酸民很多，請大家在遊戲裡當網路酸民吧！
-                </p>
-                <a href="https://serpensspiritstudio.itch.io/troll-hater-simulator" target="_blank"
-                    class="text-blue-500 underline">前往作品連結</a>
-            </div>
-            <div class="bg-white/10 backdrop-blur-sm p-4 rounded-lg shadow-lg border border-white/20">
-                <img src="https://img.itch.zone/aW1nLzIyNDgxMDg1LnBuZw==/315x250%23c/v0CXHq.png" alt="作品封面"
-                    class="w-full h-auto rounded mb-2" loading="lazy">
-                <h2 class="text-xl font-semibold mb-2">作品名稱：實驗品0803</h2>
-                <p class="text-sm text-gray-700 mb-2">xx</p>
-                <p class="text-sm mb-4">
-                    打怪檢金幣遊戲
-                </p>
-                <a href="https://fywww1.itch.io/0803" target="_blank" class="text-blue-500 underline">前往作品連結</a>
-            </div>
-        </div>
-    </main>
+<body>
+<h1>網站已經搬家</h1>
+<p>Hello, Godot! Game Jam 的介紹、常見問答和歷屆成果，都已經搬到 <a href="https://godot-guild.pages.dev/events/hello-godot-2025-summer/">Godot 開拓者交流互助公會網站</a>。</p>
+<p>如果沒有自動跳轉，請點這裡：<a href="https://godot-guild.pages.dev/events/hello-godot-2025-summer/">Hello, Godot! Game Jam 2025 Summer</a></p>
 </body>
-
 </html>

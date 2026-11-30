@@ -1,96 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>新聞總覽｜Hello, Godot! Game Jam</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            background-image: url('images/background.webp');
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            background-position: center;
-        }
-
-        .overlay {
-            position: fixed;
-            inset: 0;
-            background-color: rgba(0, 0, 0, 0);
-            backdrop-filter: blur(4px);
-            z-index: 0;
-        }
-
-        .nav-link {
-            position: relative;
-            display: inline-block;
-            color: #1d4ed8;
-            transition: color 0.3s ease;
-        }
-
-        .nav-link::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            bottom: -6px;
-            width: 0%;
-            height: 2px;
-            background-color: #61ffb0;
-            transition: width 0.3s ease;
-        }
-
-        .nav-link:hover {
-            color: #ffffff;
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        .nav-link-bordered {
-            text-shadow: -1px -1px 0 #1c1d1f, 1px -1px 0 #1c1d1f, -1px 1px 0 #1c1d1f, 1px 1px 0 #1c1d1f;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Hello, Godot! Game Jam 的網站已搬到 Godot 開拓者交流互助公會網站，這頁只負責轉址 -->
+<title>已搬家：Hello, Godot! Game Jam</title>
+<link rel="canonical" href="https://godot-guild.pages.dev/jam/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://godot-guild.pages.dev/jam/">
+<script>location.replace("https://godot-guild.pages.dev/jam/");</script>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1.25rem;line-height:1.7;color:#1f2328}@media(prefers-color-scheme:dark){body{background:#16181c;color:#e6e8eb}a{color:#7aa7ff}}</style>
 </head>
-
-<body class="text-gray-800 relative">
-    <div class="overlay"></div>
-
-    <!-- 導覽列 -->
-    <nav
-        class="bg-[#065596]/40 backdrop-blur-sm border border-white/20 shadow-md shadow-black/20 text-white p-4 flex flex-wrap items-center justify-between z-10 relative">
-        <div class="flex-1 text-center flex justify-center gap-10 flex-wrap text-[clamp(1rem,2.5vw,1.5rem)]">
-            <a href="index.html" class="nav-link nav-link-bordered text-white font-semibold">活動資訊</a>
-            <a href="news.html" class="nav-link nav-link-bordered text-white font-semibold">所有新聞</a>
-            <a href="faq.html" class="nav-link nav-link-bordered text-white font-semibold">常見問答</a>
-            <a href="archives.html" class="nav-link nav-link-bordered text-white font-semibold">歷屆回顧</a>
-        </div>
-        <div class="flex items-center gap-4">
-            <a href="https://godotpioneersguild.kktix.cc/events/hellogodot2026" target="_blank"
-                class="nav-link-bordered bg-white/30 hover:bg-yellow-400 text-[clamp(1rem,2.5vw,1.5rem)] text-white font-bold py-2 px-4 rounded shadow-sm shadow-black/40 transition">
-                立即報名
-            </a>
-            <a href="https://discord.com/invite/kpZ5G9HeYT" target="_blank" class="w-12 h-12 block">
-                <img src="images/logo.png" alt="Logo" class="w-full h-full object-contain" />
-            </a>
-        </div>
-    </nav>
-
-    <main class="max-w-3xl mx-auto py-10 px-4 bg-white/80 backdrop-blur-md rounded-xl mt-6 relative z-10">
-        <h1 class="text-3xl font-bold mb-6 text-center">📰 所有新聞</h1>
-        <div class="grid grid-cols-1 gap-6">
-            <a href="news/announce1.html" class="block p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
-                <h2 class="text-xl font-semibold mb-2">🎉 第二屆活動正式開放報名！</h2>
-                <p class="text-gray-600 text-sm">活動介紹、報名方式與相關連結已正式公開，歡迎填表加入！</p>
-            </a>
-            <a href="news/announce2.html" class="block p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
-                <h2 class="text-xl font-semibold mb-2">📬 主題與成就投稿開放中！</h2>
-                <p class="text-gray-600 text-sm">想出題給所有參加者嗎？現在就投稿你的主題與成就挑戰！</p>
-            </a>
-        </div>
-    </main>
+<body>
+<h1>網站已經搬家</h1>
+<p>Hello, Godot! Game Jam 的介紹、常見問答和歷屆成果，都已經搬到 <a href="https://godot-guild.pages.dev/jam/">Godot 開拓者交流互助公會網站</a>。</p>
+<p>如果沒有自動跳轉，請點這裡：<a href="https://godot-guild.pages.dev/jam/">Hello, Godot! Game Jam</a></p>
 </body>
-
 </html>
